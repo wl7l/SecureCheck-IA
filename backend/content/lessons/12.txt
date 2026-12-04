@@ -1,0 +1,28 @@
+titulo: Celular e computador protegidos no dia a dia
+
+== normal
+img: ilus_celular.jpg | O aparelho é a porta de entrada de toda a sua vida online.
+p: Não adianta ter senhas fortes se o próprio aparelho está desprotegido. Um celular sem bloqueio de tela, com sistema desatualizado ou com aplicativos instalados de fora da loja oficial é um convite para criminosos. A boa notícia: poucos hábitos resolvem a maior parte do problema.
+h: Os quatro pilares
+lista: Atualizações: instale as atualizações do sistema e dos aplicativos assim que possível — elas fecham brechas que os criminosos já conhecem. ;; Bloqueio de tela: use senha, PIN longo ou biometria; evite padrões simples como "L" ou "0000". ;; Lojas oficiais: instale apps só da Play Store ou da App Store e desconfie de "APK" enviado por mensagem. ;; Backup: mantenha cópia das fotos e documentos na nuvem ou em outro dispositivo.
+h: Permissões de aplicativos
+p: Cada aplicativo pede acesso a recursos como câmera, microfone, contatos, localização e SMS. Um app de lanterna não precisa ler suas mensagens. Revise de vez em quando em Configurações > Privacidade (ou Aplicativos > Permissões) e retire o que não faz sentido. Atenção especial a apps que pedem "acessibilidade" ou "sobrepor a outros apps": esses poderes são usados por golpes de acesso remoto.
+site: http://atualizacao-whatsapp-gold.apk-download.top | golpe | Ninguém precisa baixar WhatsApp "Gold" ou atualização por link. Endereço com ".top", sem HTTPS e oferecendo APK: é a receita de um aplicativo espião.
+h: Wi-Fi público e redes
+p: Redes abertas de shoppings, aeroportos e cafés podem ser falsas ou monitoradas. Para acessar banco ou fazer compras, prefira os dados móveis. Em casa, troque a senha padrão do roteador e use criptografia WPA2 ou WPA3.
+dica: Desative o Wi-Fi e o Bluetooth quando não estiver usando: além de economizar bateria, o aparelho para de procurar redes desconhecidas.
+h: Se o celular for roubado
+passos: Ligue de outro aparelho para o banco e peça o bloqueio dos apps e cartões. ;; Bloqueie a linha com a operadora (o chip também é usado para receber códigos). ;; Use "Encontrar meu dispositivo" (Android) ou "Buscar" (iPhone) para bloquear e, se preciso, apagar o aparelho. ;; Registre boletim de ocorrência informando o IMEI do aparelho. ;; Troque as senhas do e-mail e das redes sociais.
+mito: Celular não pega vírus. | mito | Celulares podem receber aplicativos espiões e trojans bancários, principalmente quando se instala app fora da loja oficial ou se concede permissões de acessibilidade a desconhecidos.
+alerta: Se alguém ao telefone pedir para você instalar um aplicativo de "suporte" ou "segurança" (como AnyDesk ou TeamViewer), desligue. É o golpe do acesso remoto: a pessoa passa a ver e controlar sua tela, inclusive o app do banco.
+quiz: Qual atitude deixa o celular mais protegido? | Instalar atualizações do sistema ;; Baixar apps por links de mensagem ;; Tirar o bloqueio de tela | 1 | As atualizações corrigem falhas de segurança conhecidas; adiar deixa a porta aberta por mais tempo.
+check: Meu celular tem bloqueio de tela forte ;; Eu instalo as atualizações sem demorar ;; Eu só baixo aplicativos da loja oficial ;; Eu revisei as permissões dos meus apps ;; Eu sei o que fazer se o celular for roubado
+
+== facil
+img: ilus_celular.jpg | Cuidar do celular é cuidar da sua vida na internet.
+p: O celular guarda nossas conversas, fotos e até o dinheiro do banco. Por isso ele precisa de algumas proteções simples.
+lista: Coloque senha ou digital para desbloquear o celular. ;; Quando o celular pedir para atualizar, atualize. ;; Baixe aplicativos só da loja do celular (Play Store ou App Store). ;; Guarde suas fotos na nuvem para não perder.
+site: http://atualizacao-whatsapp-gold.apk-download.top | golpe | Não existe WhatsApp "Gold". Esse link instala um programa que espiona o seu celular.
+passos: Se roubarem seu celular, ligue para o banco de outro telefone. ;; Ligue para a operadora e bloqueie o chip. ;; Faça boletim de ocorrência. ;; Peça ajuda para trocar as senhas.
+alerta: Se alguém ligar pedindo para você instalar um aplicativo no celular, desligue. Pode ser golpe para mexer no seu banco.
+mito: Celular não pega vírus. | mito | Pega sim. Principalmente quando a gente instala aplicativo que chegou por mensagem.

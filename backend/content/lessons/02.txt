@@ -1,0 +1,37 @@
+titulo: Como proteger sua vida online
+
+== normal
+img: ilus_protecao.jpg | Proteção digital é feita de vários hábitos pequenos, como camadas de um escudo.
+p: Proteger a vida online não depende de um único programa mágico. Segurança digital funciona em camadas: cada hábito bom fecha uma porta que um criminoso poderia usar. Se uma camada falhar, as outras continuam protegendo você. Os especialistas chamam isso de "defesa em profundidade".
+h: 1. Mantenha tudo atualizado
+p: Atualizações do sistema e dos aplicativos não servem só para trazer novidades: a maioria delas corrige falhas de segurança (vulnerabilidades) que os criminosos já conhecem e exploram. Um celular desatualizado é como uma casa com a fechadura quebrada e o endereço publicado na internet. Ative as atualizações automáticas sempre que possível.
+h: 2. Instale apps só das lojas oficiais
+p: Aplicativos baixados fora da Google Play ou da App Store (arquivos .apk enviados por mensagem, por exemplo) podem conter malware: programas que espionam, roubam senhas ou controlam o aparelho. Mesmo nas lojas oficiais, confira o desenvolvedor, a quantidade de downloads e as avaliações.
+alerta: Nenhum banco pede para você instalar aplicativo de "proteção" ou de acesso remoto por telefone. Esse é o golpe do falso suporte: com esse app, o criminoso vê e controla a sua tela.
+h: 3. Cuidado com Wi-Fi público
+p: Redes abertas de shoppings, aeroportos e cafés podem ser falsas (criadas por um golpista com um nome parecido) ou monitoradas. Para acessar banco, e-mail ou fazer compras, prefira os dados móveis. Se precisar usar Wi-Fi público, confira se o site usa HTTPS e evite digitar senhas.
+h: 4. Faça backup
+p: Backup é uma cópia dos seus arquivos guardada em outro lugar (na nuvem ou num HD externo). Se o celular for roubado, quebrar ou for atacado por um ransomware — vírus que sequestra arquivos e pede resgate —, você recupera tudo sem pagar nada a ninguém.
+dica: Uma regra famosa é a 3-2-1: três cópias dos dados, em dois tipos de mídia diferentes, sendo uma fora de casa (por exemplo, na nuvem).
+h: 5. Bloqueie a tela e ative a localização do aparelho
+p: Use senha forte ou biometria para desbloquear o celular e ative o recurso "Encontrar meu dispositivo" (Android) ou "Buscar" (iPhone). Com ele, dá para localizar, bloquear e até apagar o aparelho à distância em caso de roubo.
+site: http://wifi-gratis-shopping.login-rapido.xyz | golpe | Endereço sem HTTPS, terminação ".xyz" e nome cheio de iscas ("grátis", "login"). Páginas assim costumam roubar dados de quem tenta se conectar.
+mito: Celular não pega vírus, só computador. | mito | Celulares também são alvo de malware, principalmente por apps baixados fora da loja oficial e por links maliciosos.
+quiz: Qual é a principal razão para instalar as atualizações do celular? | Corrigir falhas de segurança ;; Mudar as cores do sistema ;; Deixar a bateria mais bonita | 1 | As atualizações fecham brechas que criminosos já sabem usar.
+check: Meu celular está com as atualizações em dia ;; Eu só instalo apps da loja oficial ;; Eu tenho backup das minhas fotos ;; O "Encontrar meu dispositivo" está ativado ;; Eu uso dados móveis para acessar o banco na rua
+
+== facil
+img: ilus_protecao.jpg | Cuidar da segurança é como cuidar da casa: várias trancas juntas.
+p: Para se proteger na internet, não existe um único truque. São vários cuidados pequenos que, juntos, funcionam como um escudo.
+h: Atualize o celular
+p: Quando o celular pedir para atualizar, aceite. A atualização conserta "buracos" que os ladrões usam para entrar. É como trocar uma fechadura que estava quebrada.
+h: Baixe aplicativos só da loja
+p: Só instale aplicativos pela loja do celular (Play Store ou App Store). Nunca instale um aplicativo que alguém mandou por mensagem.
+alerta: Se alguém ligar dizendo que é do banco e pedir para você instalar um aplicativo, desligue. É golpe!
+h: Internet grátis da rua
+p: O Wi-Fi grátis do shopping ou da praça pode ser perigoso. Para entrar no banco, use a internet do seu próprio celular (os dados móveis).
+h: Guarde uma cópia das suas fotos
+p: Peça para alguém de confiança te ajudar a ligar o "backup". Assim, se o celular quebrar ou for roubado, suas fotos não se perdem.
+dica: Coloque senha para abrir o celular. Se ele for perdido, ninguém mexe nas suas coisas.
+mito: Celular não pega vírus. | mito | Celular também pega vírus, principalmente quando a gente instala aplicativos de fora da loja.
+check: Meu celular está atualizado ;; Eu só baixo aplicativos da loja ;; Meu celular tem senha

@@ -1,0 +1,35 @@
+# dependências e builds
+node_modules/
+dist/
+build/
+coverage/
+*.tsbuildinfo
+
+# segredos e configuração local — NUNCA versionar
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+securecheck.properties
+
+# bancos locais de desenvolvimento/teste
+backend/.devdb/
+backend/.pgtmp/
+backend/.testdb/
+*.traineddata
+
+# protótipo Java
+legacy/desktop-java/target/
+legacy/desktop-java/out/
+*.class
+
+# sistema/editores
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/*
+!.vscode/extensions.json
+*.log
+npm-debug.log*
+.netlify/

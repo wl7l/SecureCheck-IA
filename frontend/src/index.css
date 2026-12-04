@@ -1,0 +1,243 @@
+@import 'tailwindcss';
+
+/* ============================================================
+   SecureCheck — tokens de design
+   Identidade do protótipo SecureCheck (Penpot): rosa #c82a7c, roxo #7a175a,
+   roxo escuro #4a0a3a, quase preto #2c051f, rosa vivo #f23798 (modo escuro).
+   Verde/amarelo/vermelho = risco (sempre com ícone + texto).
+   Todas as combinações de texto foram conferidas (contraste WCAG AA ou melhor).
+   Temas: claro (padrão), escuro (.dark) e alto contraste (.high-contrast).
+   ============================================================ */
+@custom-variant dark (&:where(.dark, .dark *));
+
+:root {
+  --bg: #fcf5f9;
+  --surface: #ffffff;
+  --surface-2: #fbeef5;
+  --border: #f0d9e6;
+  --fg: #2c051f;
+  --muted: #7a4a68;
+  --primary: #c82a7c;
+  --primary-hover: #7a175a;
+  --primary-soft: #fbe3ef;
+  --primary-fg: #ffffff;
+  --ring: #f23798;
+  --brand-from: #a71a5b;
+  --brand-to: #42153f;
+  --glow-1: rgb(200 42 124 / 0.13);
+  --glow-2: rgb(242 55 152 / 0.08);
+  --safe: #15803d;
+  --safe-soft: #dcfce7;
+  --warn: #a16207;
+  --warn-soft: #fef3c7;
+  --danger: #b91c1c;
+  --danger-soft: #fee2e2;
+  --shadow: 0 1px 2px rgb(44 5 31 / 0.05), 0 8px 24px -12px rgb(122 23 90 / 0.18);
+  color-scheme: light;
+}
+
+.dark {
+  --bg: #16040f;
+  --surface: #1d0716;
+  --surface-2: #2c051f;
+  --border: #4a1a3a;
+  --fg: #fbe8f2;
+  --muted: #d9a8c4;
+  --primary: #f45bab;
+  --primary-hover: #f98dc5;
+  --primary-soft: #3a072d;
+  --primary-fg: #16040f;
+  --ring: #ff7ac4;
+  --brand-from: #f45bab;
+  --brand-to: #f98dc5;
+  --glow-1: rgb(200 42 124 / 0.22);
+  --glow-2: rgb(122 23 90 / 0.25);
+  --safe: #4ade80;
+  --safe-soft: #0f2e1f;
+  --warn: #facc15;
+  --warn-soft: #33290a;
+  --danger: #f87171;
+  --danger-soft: #3a1414;
+  --shadow: 0 1px 2px rgb(0 0 0 / 0.3), 0 10px 30px -12px rgb(0 0 0 / 0.6);
+  color-scheme: dark;
+}
+
+/* Alto contraste: cores puras, bordas fortes, sem transparências */
+.high-contrast {
+  --bg: #ffffff;
+  --surface: #ffffff;
+  --surface-2: #ffffff;
+  --border: #000000;
+  --fg: #000000;
+  --muted: #1a1a1a;
+  --primary: #a3005f;
+  --primary-hover: #6a0049;
+  --brand-from: #a3005f;
+  --brand-to: #4a0a3a;
+  --glow-1: transparent;
+  --glow-2: transparent;
+  --primary-soft: #ffffff;
+  --primary-fg: #ffffff;
+  --ring: #ff6600;
+  --safe: #005c00;
+  --safe-soft: #ffffff;
+  --warn: #6b4a00;
+  --warn-soft: #ffffff;
+  --danger: #a30000;
+  --danger-soft: #ffffff;
+  --shadow: none;
+}
+.dark.high-contrast {
+  --bg: #000000;
+  --surface: #000000;
+  --surface-2: #000000;
+  --border: #ffffff;
+  --fg: #ffffff;
+  --muted: #f0f0f0;
+  --primary: #ff7ac4;
+  --primary-hover: #ffb3dc;
+  --brand-from: #ff7ac4;
+  --brand-to: #ff7ac4;
+  --glow-1: transparent;
+  --glow-2: transparent;
+  --primary-soft: #000000;
+  --primary-fg: #000000;
+  --ring: #00ffff;
+  --safe: #00ff66;
+  --safe-soft: #000000;
+  --warn: #ffd400;
+  --warn-soft: #000000;
+  --danger: #ff5c5c;
+  --danger-soft: #000000;
+}
+.high-contrast * {
+  text-shadow: none !important;
+}
+.high-contrast .card,
+.high-contrast [data-hc-border] {
+  border-width: 2px !important;
+}
+.high-contrast a {
+  text-decoration: underline;
+}
+
+@theme inline {
+  --color-bg: var(--bg);
+  --color-surface: var(--surface);
+  --color-surface-2: var(--surface-2);
+  --color-border: var(--border);
+  --color-fg: var(--fg);
+  --color-muted: var(--muted);
+  --color-primary: var(--primary);
+  --color-primary-hover: var(--primary-hover);
+  --color-primary-soft: var(--primary-soft);
+  --color-primary-fg: var(--primary-fg);
+  --color-ring: var(--ring);
+  --color-safe: var(--safe);
+  --color-safe-soft: var(--safe-soft);
+  --color-warn: var(--warn);
+  --color-warn-soft: var(--warn-soft);
+  --color-danger: var(--danger);
+  --color-danger-soft: var(--danger-soft);
+  --font-sans: 'Inter Tight Variable', 'Inter Tight', 'Segoe UI', system-ui, -apple-system, Roboto, 'Helvetica Neue', Arial, sans-serif;
+  --shadow-card: var(--shadow);
+}
+
+html {
+  -webkit-text-size-adjust: 100%;
+}
+body {
+  @apply bg-bg text-fg font-sans antialiased;
+  min-height: 100dvh;
+  /* brilho suave em rosa, como os fundos do protótipo (some no alto contraste) */
+  background-image:
+    radial-gradient(55% 45% at 85% 80%, var(--glow-1), transparent 70%),
+    radial-gradient(45% 40% at 15% 10%, var(--glow-2), transparent 70%);
+  background-attachment: fixed;
+}
+/* gradiente da marca (texto do logotipo, faixas de destaque) */
+.brand-gradient {
+  background-image: linear-gradient(180deg, var(--brand-from), var(--brand-to));
+}
+.brand-text {
+  background-image: linear-gradient(180deg, var(--brand-from), var(--brand-to));
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+.high-contrast .brand-text {
+  background: none;
+  color: var(--primary);
+}
+
+/* Foco sempre visível para navegação por teclado */
+:focus-visible {
+  outline: 3px solid var(--ring);
+  outline-offset: 2px;
+  border-radius: 6px;
+}
+
+/* Pular para o conteúdo */
+.skip-link {
+  position: absolute;
+  left: 1rem;
+  top: -100px;
+  z-index: 100;
+  @apply rounded-lg bg-primary px-4 py-2 font-semibold text-primary-fg;
+}
+.skip-link:focus {
+  top: 1rem;
+}
+
+/* Movimento reduzido: pela preferência do sistema OU pela central de acessibilidade */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+.reduce-motion *,
+.reduce-motion *::before,
+.reduce-motion *::after {
+  animation-duration: 0.01ms !important;
+  transition-duration: 0.01ms !important;
+  scroll-behavior: auto !important;
+}
+
+/* Conteúdo em Markdown do assistente */
+.prose-sc p {
+  margin: 0.5em 0;
+}
+.prose-sc ul,
+.prose-sc ol {
+  margin: 0.5em 0;
+  padding-left: 1.3em;
+}
+.prose-sc ul {
+  list-style: disc;
+}
+.prose-sc ol {
+  list-style: decimal;
+}
+.prose-sc li {
+  margin: 0.2em 0;
+}
+.prose-sc strong {
+  font-weight: 700;
+}
+.prose-sc a {
+  color: var(--primary);
+  text-decoration: underline;
+}
+.prose-sc code {
+  @apply rounded bg-surface-2 px-1 py-0.5 text-[0.9em];
+}
+
+/* o <main> recebe foco só para leitores de tela anunciarem a nova página; sem contorno visual */
+#conteudo:focus,
+#conteudo:focus-visible {
+  outline: none;
+}

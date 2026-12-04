@@ -1,0 +1,33 @@
+titulo: Protegendo sua família e seus dados
+
+== normal
+img: ilus_familia.jpg | Segurança digital é um assunto para conversar em família.
+p: Golpistas adoram atingir pessoas que confiam demais ou que estão começando agora no mundo digital: crianças, adolescentes e idosos. Proteger a família não é proibir a internet, e sim combinar regras simples, conversar sem julgamento e criar um ambiente em que todos se sintam à vontade para pedir ajuda quando algo parecer estranho.
+h: Crie uma "palavra-segura" da família
+p: Combine uma palavra ou pergunta secreta que só a família conhece. Se alguém ligar ou mandar mensagem dizendo ser um parente em apuros pedindo dinheiro, pergunte a palavra. Golpista não sabe. Isso derruba na hora o golpe do falso parente e até golpes com voz clonada por inteligência artificial.
+dica: Escolha algo que não esteja nas redes sociais: nada de nome do cachorro ou time do coração.
+h: Para as crianças e adolescentes
+lista: Use o controle parental do celular e do videogame (Family Link, Tempo de Uso). ;; Explique que ninguém de verdade pede fotos íntimas, endereço ou senha. ;; Combine que eles podem contar qualquer coisa estranha sem levar bronca. ;; Desconfie de "amigos" de jogos online que oferecem presentes ou moedas do jogo.
+h: Para os idosos
+p: Pessoas mais velhas são alvo frequente de golpes de falsa central de banco, falso empréstimo consignado e falso parente. Ajude a configurar limites menores para o Pix, deixe salvos os números oficiais do banco e combine que, antes de qualquer transferência fora do comum, ele ou ela vai ligar para alguém da família.
+sms: Filho | Mãe, meu celular caiu na água, esse é meu número novo. Salva aí. Preciso pagar um boleto urgente hoje, consegue me fazer um Pix de R$ 1.500? Amanhã te devolvo. | golpe | É o golpe do falso parente: número novo, pressa e pedido de dinheiro. Ligue para o número antigo ou pergunte a palavra-segura da família antes de qualquer Pix.
+h: Cuidado com os documentos
+p: Fotos de RG, CPF, cartão e comprovante de residência valem ouro para criminosos: com elas, eles abrem contas, fazem empréstimos e compras no seu nome. Nunca envie fotos de documentos por mensagem sem ter certeza de quem vai receber, e não publique fotos de crianças com uniforme escolar ou de documentos nas redes.
+alerta: Se os documentos de alguém da família vazaram, cadastre-se no Registrato (Banco Central) e em serviços de alerta de CPF para descobrir se abriram contas ou empréstimos no nome da pessoa.
+mito: Quem é jovem e "nasceu no digital" não cai em golpe. | mito | Jovens caem muito em golpes de jogos, falsas vagas de emprego e lojas falsas. Ninguém está imune: o que protege é o hábito de desconfiar.
+quiz: Qual é a melhor forma de confirmar se é mesmo um parente pedindo dinheiro? | Perguntar a palavra-segura ou ligar para o número antigo ;; Ver se a foto de perfil é a dele ;; Pedir para ele mandar um áudio curto | 1 | Foto e até voz podem ser copiadas. A palavra-segura e a ligação para o número que você já tinha são as formas mais confiáveis.
+check: Minha família tem uma palavra-segura ;; Os celulares das crianças têm controle parental ;; Os idosos da família têm limite de Pix menor ;; Eu não mando foto de documento por mensagem
+
+== facil
+img: ilus_familia.jpg | Cuidar da família também é cuidar do celular de todo mundo.
+p: Os golpistas gostam de enganar quem confia muito: crianças e pessoas mais velhas. Por isso é bom a família inteira conversar sobre isso, sem brigas e sem vergonha.
+h: Palavra secreta da família
+p: Escolham juntos uma palavra secreta. Se alguém mandar mensagem dizendo que é da família e pedir dinheiro, pergunte a palavra. Se a pessoa não souber, é golpe.
+dica: Não use como palavra secreta o nome do cachorro ou do time, porque isso aparece nas fotos e redes sociais.
+h: Crianças
+p: Diga para as crianças que elas podem contar qualquer coisa estranha que aparecer no celular ou no jogo, sem levar bronca. Ninguém de verdade pede foto, endereço ou senha.
+h: Avós e pais
+p: Ajude a diminuir o limite do Pix no aplicativo do banco e combine: antes de mandar dinheiro para alguém, liga para a família para conferir.
+sms: Filho | Mãe, esse é meu número novo. Preciso pagar uma conta urgente, me faz um Pix de R$ 1.500? | golpe | Número novo e pedido de dinheiro com pressa é golpe muito comum. Ligue para o número antigo do seu filho antes de mandar qualquer coisa.
+alerta: Não mande foto do RG, CPF ou cartão por mensagem. Com essas fotos, o ladrão consegue fazer coisas no seu nome.
+check: Minha família tem uma palavra secreta ;; Eu ligo antes de mandar dinheiro ;; Eu não mando foto de documentos

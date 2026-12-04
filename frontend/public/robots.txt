@@ -1,0 +1,8 @@
+User-agent: *
+Allow: /$
+Allow: /sobre
+Allow: /privacidade
+Allow: /biblioteca
+Allow: /ameacas
+Disallow: /api/
+Disallow: /app/

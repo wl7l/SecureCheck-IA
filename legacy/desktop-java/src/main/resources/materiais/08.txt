@@ -1,0 +1,26 @@
+titulo: Verificação em duas etapas
+
+== normal
+img: ilus_2fa.jpg | Senha + código: mesmo que roubem a senha, falta a segunda chave.
+p: A verificação em duas etapas (também chamada de 2FA ou autenticação de dois fatores) adiciona uma segunda tranca às suas contas. Além de algo que você SABE (a senha), o serviço pede algo que você TEM (o celular, que recebe ou gera um código) ou algo que você É (sua digital ou rosto). Assim, mesmo que a sua senha vaze, o invasor não consegue entrar.
+h: Os tipos de segundo fator
+lista: Código por SMS: melhor do que nada, mas pode ser interceptado em golpes de troca de chip. ;; App autenticador (Google Authenticator, Microsoft Authenticator, Authy): gera códigos que mudam a cada 30 segundos, mesmo sem internet. ;; Confirmação no app (notificação "É você tentando entrar?"). ;; Chaves de segurança físicas e passkeys: as mais fortes contra phishing.
+dica: Ao ativar a 2FA, o serviço costuma mostrar "códigos de recuperação". Guarde-os num lugar seguro (no gerenciador de senhas ou impressos). Eles salvam você se perder o celular.
+h: Onde ativar primeiro
+passos: E-mail principal (ele recupera todas as outras contas). ;; WhatsApp: Configurações > Conta > Confirmação em duas etapas. ;; Instagram e Facebook: Central de contas > Senha e segurança. ;; Conta Google/Apple e serviços de nuvem. ;; Bancos e lojas que guardam seu cartão.
+alerta: O código da verificação em duas etapas nunca deve ser passado para ninguém. Se alguém liga pedindo "o código que acabou de chegar", é golpe: a pessoa está tentando entrar na sua conta naquele exato momento.
+h: Fadiga de notificações
+p: Alguns criminosos que já têm sua senha ficam disparando pedidos de aprovação no seu celular, várias vezes, esperando que você aperte "Sim" por cansaço ou distração. Se você receber um pedido de login que não fez, NEGUE e troque a senha imediatamente.
+mito: Com verificação em duas etapas, posso usar a mesma senha em tudo. | mito | A 2FA é uma camada extra, não substitui uma senha forte e única. As duas proteções juntas são o ideal.
+quiz: Chegou uma notificação "É você tentando entrar?" e você não estava fazendo login. O que fazer? | Negar e trocar a senha ;; Aprovar para parar de chegar ;; Ignorar e esperar | 1 | Se o pedido apareceu, alguém tem a sua senha. Negue e troque a senha na hora.
+check: Meu e-mail tem verificação em duas etapas ;; Meu WhatsApp tem PIN de confirmação ;; Minhas redes sociais têm 2FA ;; Eu guardei os códigos de recuperação
+
+== facil
+img: ilus_2fa.jpg | Duas trancas são melhores que uma.
+p: Verificação em duas etapas é como ter duas trancas na porta. A primeira é a sua senha. A segunda é um código que chega no seu celular na hora de entrar. Se o ladrão descobrir a senha, ele ainda fica sem o código e não consegue entrar.
+h: Onde ligar
+passos: No WhatsApp: Configurações, depois Conta, depois Confirmação em duas etapas. Crie um número de 6 dígitos que só você sabe. ;; No e-mail. ;; No Facebook e no Instagram.
+dica: Peça para alguém de confiança te ajudar a ligar essa proteção. Leva poucos minutos.
+alerta: Se alguém ligar pedindo o código que chegou no seu celular, desligue. É golpe!
+mito: Se tenho as duas trancas, posso usar senha fácil. | mito | Mesmo com as duas trancas, a senha precisa ser boa.
+check: Liguei a proteção no WhatsApp ;; Liguei a proteção no e-mail

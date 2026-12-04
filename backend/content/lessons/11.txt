@@ -1,0 +1,29 @@
+titulo: Protegendo suas informações pessoais (CPF, documentos e vazamentos)
+
+== normal
+img: ilus_privacidade.jpg | Seus dados pessoais valem dinheiro — para você e para os golpistas.
+p: Nome completo, CPF, data de nascimento, endereço, nome da mãe, fotos de documentos: com essas informações, um criminoso consegue abrir contas digitais, pedir empréstimos, fazer compras a prazo e até se passar por você em conversas com bancos e lojas. Por isso, dados pessoais devem ser tratados como dinheiro: só entregue quando for realmente necessário e para quem você confirmou ser legítimo.
+h: Por onde os dados vazam
+lista: Vazamentos de empresas e órgãos que guardam seus dados. ;; Formulários falsos de "promoção", "pesquisa" ou "cadastro de benefício". ;; Fotos de documentos enviadas por WhatsApp ou e-mail e esquecidas na conversa. ;; Perfis abertos nas redes sociais com data de aniversário, cidade e família. ;; Ligações de supostas centrais pedindo para "confirmar seus dados".
+p: Um vazamento não é culpa sua, mas você pode reduzir o estrago. Quando uma empresa avisar que seus dados vazaram, troque as senhas relacionadas, fique mais atento a mensagens que citam seus dados e acompanhe o que é feito em seu nome.
+h: A LGPD está do seu lado
+p: A Lei Geral de Proteção de Dados (Lei 13.709/2018) garante que você pode perguntar a uma empresa quais dados ela tem sobre você, pedir a correção ou a exclusão de dados desnecessários e saber com quem eles foram compartilhados. A fiscalização é feita pela ANPD (Autoridade Nacional de Proteção de Dados), que recebe reclamações quando a empresa não responde.
+dica: Antes de informar o CPF numa loja ou site, pergunte: "para que vocês precisam disso?". Desconto em farmácia, por exemplo, não é motivo obrigatório para entregar o CPF.
+h: É golpe ou não?
+sms: Programa Benefício Brasil | Você tem R$ 1.250,00 em valores a receber. Para liberar, confirme nome completo, CPF, data de nascimento e foto do documento em beneficio-brasil-gov.online | golpe | O endereço não termina em ".gov.br" e pede documento com foto. Valores a receber de verdade são consultados apenas no site oficial do Banco Central, que nunca pede foto de documento por link de mensagem.
+sms: Clínica Bem Estar | Olá! Sua consulta está confirmada para quinta, 14h. Para remarcar, responda REMARCAR. | seguro | Mensagem informativa, sem link, sem pedido de dados e sem pressa. Ainda assim, se você não marcou consulta, ignore.
+h: Acompanhe o que fazem em seu nome
+passos: Consulte o Registrato, do Banco Central (com conta gov.br), para ver contas, chaves Pix e empréstimos registrados no seu CPF. ;; Ative alertas de movimentação no app do banco e do cartão. ;; Apague fotos de documentos de conversas e da galeria depois de usá-las. ;; Se perder documentos ou tiver o celular roubado, registre boletim de ocorrência (há delegacias online). ;; Avise o banco imediatamente se notar conta ou empréstimo que você não fez.
+mito: Se a mensagem traz meu CPF correto, ela veio do meu banco. | mito | Bases com CPF e nome vazam com frequência. Ter seu dado correto não prova nada — muitas vezes é justamente o que o golpista usa para parecer confiável.
+alerta: Nunca envie selfie segurando documento para alguém que pediu por mensagem. Esse tipo de foto é usado para abrir contas e validar empréstimos em seu nome.
+quiz: Qual atitude ajuda a descobrir contas abertas em seu nome? | Consultar o Registrato do Banco Central ;; Postar o CPF para pedir ajuda ;; Responder o SMS de "valores a receber" | 1 | O Registrato mostra relacionamentos com bancos, chaves Pix e empréstimos ligados ao seu CPF, direto da fonte oficial.
+check: Eu não envio foto de documento por link de mensagem ;; Eu apago fotos de documentos depois de usar ;; Eu sei que posso pedir meus dados às empresas pela LGPD ;; Eu ativei alertas de movimentação no banco
+
+== facil
+img: ilus_privacidade.jpg | Seus dados são como seu dinheiro: guarde bem.
+p: Seu nome, seu CPF, sua data de nascimento e a foto do seu documento são muito valiosos. Com eles, um golpista pode fazer compras e pedir empréstimos fingindo ser você.
+dica: Só dê o CPF quando for mesmo preciso. Pode perguntar: "para que vocês precisam do meu CPF?".
+sms: Programa Benefício Brasil | Você tem R$ 1.250,00 para receber. Mande seu CPF e uma foto do seu documento no site beneficio-brasil-gov.online | golpe | O site não termina com ".gov.br" e pede foto do documento. É golpe. O governo não pede isso por mensagem.
+passos: Não mande foto do documento para quem pediu por mensagem. ;; Depois de usar, apague a foto do documento do celular. ;; Peça para alguém de confiança te ajudar a ver, no site do Banco Central, se abriram conta no seu nome. ;; Se perder o documento, faça boletim de ocorrência.
+mito: Se a mensagem sabe meu CPF, ela é verdadeira. | mito | Os golpistas também conseguem o CPF das pessoas. Saber o seu CPF não prova nada.
+alerta: Nunca tire foto segurando o documento para mandar a alguém que pediu por mensagem.

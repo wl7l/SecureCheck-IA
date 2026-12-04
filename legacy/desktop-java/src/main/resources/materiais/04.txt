@@ -1,0 +1,34 @@
+titulo: A importância de atualizar suas chaves de segurança.
+
+== normal
+img: ilus_senhas.jpg | Senhas são as chaves da sua casa digital.
+p: Suas senhas são as chaves de tudo: e-mail, banco, redes sociais, fotos. E, assim como uma chave de verdade, elas podem ser copiadas, perdidas ou roubadas. Todos os anos, bilhões de senhas vazam de sites invadidos e são vendidas na internet. Por isso não basta ter "uma senha boa": é preciso ter senhas diferentes, fortes e, quando houver suspeita de vazamento, trocá-las.
+h: O que faz uma senha ser forte?
+p: O fator mais importante é o tamanho. Uma senha de 8 caracteres pode ser descoberta por computadores em pouco tempo; uma frase-senha de 4 ou 5 palavras aleatórias leva séculos. Misturar letras maiúsculas, minúsculas, números e símbolos ajuda, mas evitar dados pessoais (datas, nomes, time, placa do carro) é essencial.
+senha:
+dica: Experimente uma frase-senha: junte palavras que não combinam, como "Girafa-Torrada!Nuvem7". É fácil de lembrar e muito difícil de adivinhar.
+h: Uma senha para cada conta
+p: Reutilizar a mesma senha é o erro mais perigoso. Quando um site pequeno é invadido, os criminosos testam aquele e-mail e senha em bancos, redes sociais e lojas — técnica chamada "credential stuffing". Se a senha é a mesma, todas as portas se abrem de uma vez.
+h: Gerenciador de senhas
+p: Ninguém consegue decorar dezenas de senhas longas. Um gerenciador de senhas (como Bitwarden, o do Google ou o do iPhone) cria, guarda e preenche senhas fortes para você, protegidas por criptografia. Você só precisa lembrar de uma senha principal muito boa.
+h: Quando trocar a senha?
+lista: Quando o site avisar que houve vazamento de dados. ;; Quando você receber alerta de login que não reconhece. ;; Se você digitou a senha num site que depois percebeu ser falso. ;; Se compartilhou a senha com alguém. ;; Se usou a senha em um computador público.
+alerta: Nunca envie senhas por mensagem ou e-mail e nunca informe a senha a quem liga dizendo ser do banco. Empresas sérias não pedem sua senha.
+h: Chaves de acesso (passkeys)
+p: Muitos serviços já oferecem as passkeys, que substituem a senha pela biometria ou pelo PIN do celular. Elas não podem ser "digitadas" num site falso, por isso protegem muito bem contra phishing. Sempre que aparecer a opção, vale ativar.
+mito: Trocar uma letra por número (como "s3nh4") deixa a senha forte. | mito | Os programas de quebrar senhas já testam essas trocas automaticamente. O que realmente fortalece é o tamanho e a imprevisibilidade.
+quiz: O que é mais perigoso? | Usar a mesma senha em vários sites ;; Ter uma senha com 16 caracteres ;; Usar um gerenciador de senhas | 1 | Se um site vazar, a senha repetida abre todas as suas outras contas.
+check: Eu uso senhas diferentes em cada conta importante ;; Minhas senhas têm mais de 12 caracteres ;; Eu uso (ou vou usar) um gerenciador de senhas ;; Eu ativei as passkeys onde dá
+
+== facil
+img: ilus_senhas.jpg | A senha é a chave da sua casa na internet.
+p: A senha é como a chave de casa. Se alguém copia a sua chave, entra quando quiser. Na internet é igual: com a sua senha, o ladrão entra no seu banco, no seu WhatsApp e nas suas fotos.
+h: Como fazer uma senha boa
+p: Senha boa é senha comprida. Em vez de uma palavra só, use uma frase com várias palavras que não combinam, por exemplo: "Banana-Azul!Sapato9". Não use seu aniversário, seu nome ou "123456".
+senha:
+dica: Use uma senha diferente para cada coisa: uma para o banco, outra para o e-mail, outra para o Facebook. Se descobrirem uma, as outras continuam seguras.
+h: Esqueço as senhas, e agora?
+p: Existe um "caderno digital trancado" chamado gerenciador de senhas. Ele guarda todas as suas senhas com segurança. Peça para alguém de confiança te ajudar a configurar.
+alerta: Ninguém do banco pede sua senha. Se alguém pedir, é ladrão.
+mito: Senha com o nome do meu cachorro é segura porque ninguém sabe. | mito | Muita gente posta fotos do cachorro com o nome dele. É fácil descobrir.
+check: Minhas senhas não são meu aniversário ;; Eu uso senhas diferentes ;; Eu nunca conto minha senha para ninguém

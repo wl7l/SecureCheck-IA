@@ -1,0 +1,7 @@
+# Copie este arquivo para "securecheck.properties" (nesta mesma pasta) e cole a chave da IA.
+# Gemini (grátis): https://aistudio.google.com/apikey
+geminiKey=COLE_SUA_CHAVE_AQUI
+
+# Opcional: usar o Claude em vez do Gemini
+# ia=claude
+# claudeKey=

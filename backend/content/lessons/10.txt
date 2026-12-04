@@ -1,0 +1,31 @@
+titulo: Privacidade nas redes sociais
+
+== normal
+img: ilus_privacidade.jpg | O que você posta pode ser visto por mais gente do que imagina.
+p: Cada foto, comentário e check-in conta um pedacinho da sua vida. Separadamente parecem inofensivos, mas juntos revelam onde você mora, sua rotina, a escola dos seus filhos, quando você viaja e até respostas para perguntas de segurança. Criminosos usam essas informações para golpes personalizados, roubo de identidade e até crimes no mundo físico.
+h: Ajustes que valem a pena
+lista: Deixe o perfil privado e revise quem pode ver suas publicações antigas. ;; Desative a localização automática nas fotos e nos posts. ;; Esconda telefone, e-mail e data de nascimento do perfil público. ;; Revise os aplicativos e sites conectados à sua conta. ;; Ative alertas de login e a verificação em duas etapas.
+dica: Poste as fotos da viagem quando voltar. Publicar em tempo real avisa a todos que sua casa está vazia.
+h: Perfis falsos e sorteios
+p: Golpistas clonam perfis de lojas, influenciadores e até de amigos para anunciar sorteios falsos, vender produtos que não existem ou pedir dinheiro emprestado. Sorteio verdadeiro não cobra "taxa de envio" e não pede dados do cartão. Perfis oficiais de marcas costumam ter o selo de verificado, muitos seguidores e histórico longo.
+sms: @loja.oficial.sorteios | Parabéns!!! Você foi sorteada para ganhar um iPhone 16! Para receber, pague só o frete de R$ 39,90 no Pix e envie o comprovante aqui. | golpe | Ninguém precisa pagar para receber um prêmio. O perfil imita uma loja e usa a empolgação para conseguir o Pix.
+h: Testes e "trends" que coletam dados
+p: "Descubra seu nome de artista: junte o nome do seu primeiro animal com a rua onde você cresceu." Brincadeiras assim pedem justamente as respostas de perguntas de segurança usadas para recuperar contas. Também vale cuidado com apps que pedem acesso total a fotos, contatos e localização sem necessidade.
+h: Fake news
+passos: Desconfie de títulos chocantes e de pedidos como "compartilhe antes que apaguem". ;; Procure a notícia em veículos conhecidos. ;; Consulte agências de checagem de fatos. ;; Verifique a data: notícias antigas são recirculadas fora de contexto.
+alerta: Se alguém ameaçar divulgar fotos ou conversas íntimas pedindo dinheiro (sextorsão), não pague: guarde as provas, bloqueie, denuncie na plataforma e procure a polícia. Você não está sozinho(a) e a culpa não é sua.
+mito: Se meu perfil é privado, tudo que eu posto está protegido. | mito | Seguidores podem tirar print e repassar, e contas de amigos podem ser invadidas. Poste pensando que aquilo pode se tornar público.
+quiz: Qual destas publicações expõe mais você a riscos? | Foto do embarque com "15 dias fora!" ;; Foto do almoço sem localização ;; Foto de paisagem antiga | 1 | Anunciar que vai ficar muitos dias fora mostra que a casa está vazia e revela sua rotina.
+check: Meu perfil está privado ;; Eu desativei a localização automática ;; Eu não participo de "testes" que pedem dados pessoais ;; Eu checo notícias antes de compartilhar
+
+== facil
+img: ilus_privacidade.jpg | Cuidado com o que você mostra na internet.
+p: Tudo o que postamos nas redes sociais pode ser visto por muita gente, até por pessoas más. Foto da casa, da rua, da escola das crianças e da viagem ajudam o ladrão a conhecer a sua vida.
+h: Cuidados simples
+lista: Deixe seu perfil fechado, só para amigos. ;; Não mostre onde você está na hora. ;; Não poste foto de documentos. ;; Poste as fotos da viagem só quando voltar para casa.
+sms: @loja.oficial.sorteios | Parabéns! Você ganhou um celular! Pague só R$ 39,90 de frete no Pix para receber. | golpe | Prêmio de verdade não cobra nada. Isso é golpe.
+h: Notícias falsas
+p: Recebeu uma notícia que dá muito medo ou raiva, pedindo para compartilhar rápido? Pare. Procure a notícia na TV ou em sites de jornais conhecidos antes de mandar para os outros.
+alerta: Se alguém ameaçar mostrar fotos suas pedindo dinheiro, não pague. Guarde as conversas e peça ajuda à polícia e a alguém de confiança.
+mito: Perfil fechado é 100% seguro. | mito | Alguém pode tirar foto da tela e mandar para outras pessoas. Pense bem antes de postar.
+check: Meu perfil é fechado ;; Eu não mostro onde estou ;; Eu confiro as notícias antes de passar adiante

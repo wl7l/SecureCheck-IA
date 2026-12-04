@@ -1,0 +1,30 @@
+titulo: Como checar a segurança e os certificados de um site.
+
+== normal
+img: ilus_certificado.jpg | O cadeado e o certificado mostram que a conexão é protegida — mas não garantem que o site é honesto.
+p: Quando você acessa um site, as informações viajam pela internet passando por vários computadores no caminho. O HTTPS (aquele cadeado ao lado do endereço) cria um "túnel" criptografado entre você e o site: ninguém no meio do caminho consegue ler o que você digita. Para isso funcionar, o site precisa de um certificado digital, emitido por uma autoridade certificadora que confirma que aquele certificado pertence àquele domínio.
+alerta: Atenção ao maior mal-entendido da internet: cadeado NÃO significa site confiável. Hoje é fácil e gratuito conseguir um certificado, então a maioria dos sites de golpe também tem cadeado. O cadeado só garante que a conversa é privada — inclusive a conversa com um golpista.
+h: Como ver o certificado
+passos: Clique no cadeado (ou no ícone de configurações) ao lado do endereço. ;; Escolha "A conexão é segura" e depois "O certificado é válido". ;; Confira em "Emitido para" se o nome bate com o site que você queria acessar. ;; Veja a validade: certificados vencidos geram alerta do navegador — não ignore.
+h: O endereço é o documento de identidade do site
+p: Mais importante que o cadeado é ler o domínio com calma. Golpistas registram endereços parecidos com os oficiais: trocam letras ("rn" no lugar de "m", "0" no lugar de "o"), adicionam palavras ("loja-oficial-promocao"), usam terminações incomuns (.xyz, .top, .shop, .online) ou colocam o nome da marca como subdomínio ("bancox.seguranca-acesso.com" — o site real é "seguranca-acesso.com").
+site: https://www.magazine-ofertas-oficial.shop/iphone | golpe | Tem cadeado, mas o domínio não é o oficial da loja: junta "ofertas", "oficial" e termina em ".shop". Lojas grandes usam o próprio nome, como "loja.com.br".
+site: https://www.gov.br/receitafederal | seguro | Domínio ".gov.br" é reservado ao governo brasileiro e só pode ser registrado por órgãos públicos. Mesmo assim, chegue a ele digitando o endereço, e não por links recebidos.
+h: Checklist antes de digitar dados
+lista: O domínio está escrito exatamente como o oficial? ;; Você chegou digitando o endereço ou por um link recebido? ;; O site tem CNPJ, endereço e canais de contato? ;; A reputação no Reclame Aqui é boa? ;; O navegador mostrou algum aviso de "site não seguro"?
+dica: Salve nos favoritos os sites do seu banco e das lojas que você usa. Assim você nunca cai em endereços falsos por erro de digitação.
+mito: Se o site tem cadeado, pode digitar o cartão sem medo. | mito | O cadeado protege a conexão, não garante a honestidade de quem está do outro lado. Golpistas também usam HTTPS.
+quiz: O que o cadeado (HTTPS) garante? | Que a conexão é criptografada ;; Que a loja é honesta ;; Que o produto vai chegar | 1 | O HTTPS protege a comunicação contra espiões no caminho. Quem é o dono do site, você precisa verificar pelo domínio e pela reputação.
+check: Eu leio o endereço antes de digitar senhas ;; Eu tenho os sites importantes nos favoritos ;; Eu não ignoro avisos de certificado do navegador
+
+== facil
+img: ilus_certificado.jpg | O cadeado ao lado do endereço do site.
+p: Quando você entra em um site, aparece em cima um cadeadinho do lado do endereço. Esse cadeado quer dizer que ninguém no caminho consegue espiar o que você escreve.
+alerta: Mas cuidado: o cadeado NÃO quer dizer que o site é honesto. Muitos sites de golpe também têm cadeado.
+h: O que olhar então?
+p: Olhe com calma o nome do site lá em cima. Os golpistas criam nomes parecidos com os verdadeiros, trocando uma letra ou colocando palavras como "oferta" e "promoção".
+site: https://www.magazine-ofertas-oficial.shop | golpe | Esse nome é cheio de palavras para enganar e termina com ".shop". Não é o site da loja de verdade.
+site: https://www.gov.br | seguro | Sites que terminam com ".gov.br" são do governo do Brasil.
+dica: Peça para alguém te ajudar a salvar o site do seu banco nos favoritos do celular. Assim você sempre entra no lugar certo.
+mito: Tem cadeado, então é seguro comprar. | mito | O cadeado só protege a conversa. Até site de golpe pode ter cadeado.
+check: Eu olho o nome do site antes de comprar ;; Eu entro no banco pelo aplicativo oficial

@@ -1,0 +1,587 @@
+{
+ "source": "Banco de questões do SecureCheck (protótipo original, ampliado para 5 alternativas)",
+ "tips": [
+  "Que tal dar férias para aquela sua senha antiga? Criar senhas fortes e diferentes para cada conta é o melhor superpoder para sua segurança!",
+  "Ative a verificação em duas etapas no WhatsApp: é um PIN extra que impede que clonem sua conta.",
+  "Recebeu um pedido de Pix de um \"parente\" com número novo? Ligue para o número antigo antes de transferir qualquer valor.",
+  "Banco nenhum pede senha, código ou para instalar aplicativo por telefone. Na dúvida, desligue e ligue você para o banco.",
+  "Preço bom demais, só no Pix e com pressa? Desconfie! Pesquise o CNPJ da loja e a reputação antes de comprar.",
+  "O cadeado no navegador só mostra que a conexão é protegida — golpistas também usam. Confira sempre o endereço do site.",
+  "Mantenha o celular e os aplicativos atualizados: as atualizações fecham brechas que os criminosos já conhecem.",
+  "Wi-Fi aberto é ótimo para vídeo, não para banco. Para coisas importantes, use os dados móveis.",
+  "O código de 6 números que chega por SMS é só seu. Quem pede esse código quer roubar sua conta.",
+  "Diminua o limite do Pix no período da noite: se o celular for roubado, o prejuízo fica bem menor.",
+  "Postar a viagem em tempo real mostra que sua casa está vazia. Que tal postar as fotos quando voltar?",
+  "Arquivo com nome \"foto.jpg.exe\" ou \"boleto.pdf.scr\" é programa disfarçado. Não abra!",
+  "Faça backup das suas fotos e documentos: se algo der errado, você não perde suas memórias.",
+  "Prints de comprovante podem ser editados. Só entregue o produto quando o dinheiro cair na sua conta.",
+  "Um gerenciador de senhas guarda todas as suas senhas com segurança. Você só precisa lembrar de uma!",
+  "Recebeu um link encurtado (bit.ly e parecidos) de alguém que não conhece? Na dúvida, mande para o SecureCheck antes de abrir.",
+  "Apps de lanterna não precisam dos seus contatos. Revise as permissões dos aplicativos de vez em quando.",
+  "Vídeo do chefe ou de um famoso pedindo dinheiro? Pode ser deepfake. Confirme por outro canal.",
+  "Golpistas usam pressa e medo. Respire, desconfie e confirme antes de agir.",
+  "Boleto chegou por e-mail? Antes de pagar, confira no app do banco o nome de quem vai receber o dinheiro."
+ ],
+ "questions": [
+  {
+   "category": "geral",
+   "stem": "Um funcionário recebe um e-mail que parece do suporte de TI dizendo que a senha expirou e que ele deve clicar num link para recadastrá-la imediatamente. A página aberta é idêntica à da empresa e pede a senha antiga e a nova. Esse tipo de ataque é conhecido como:",
+   "options": [
+    "Phishing",
+    "Ransomware",
+    "DDoS",
+    "Spyware",
+    "Adware"
+   ],
+   "correct": 0,
+   "explanation": "Phishing é quando o golpista se passa por alguém confiável (banco, empresa, suporte) para enganar você e roubar senhas ou dados, geralmente com um link para uma página falsa.",
+   "topic": "phishing"
+  },
+  {
+   "category": "geral",
+   "stem": "Ao abrir um anexo chamado \"nota_fiscal.pdf.exe\", todos os arquivos do computador ficam com nomes estranhos e aparece um aviso pedindo pagamento em criptomoeda para devolvê-los. Isso é um ataque de:",
+   "options": [
+    "Ransomware",
+    "Phishing",
+    "Adware",
+    "Spam",
+    "Keylogger"
+   ],
+   "correct": 0,
+   "explanation": "Ransomware é um vírus que \"sequestra\" seus arquivos (criptografa) e cobra um resgate. Por isso é tão importante ter backup e desconfiar de extensões duplas como .pdf.exe.",
+   "topic": "ransomware"
+  },
+  {
+   "category": "geral",
+   "stem": "Você está num café e encontra duas redes Wi-Fi abertas: \"Cafe_Gratis\" e \"Cafe_Clientes\". Qual é a atitude mais segura para acessar o banco pelo celular?",
+   "options": [
+    "Usar os dados móveis",
+    "Usar a rede mais rápida",
+    "Usar qualquer uma",
+    "Desligar o antivírus",
+    "Pedir a senha do Wi-Fi"
+   ],
+   "correct": 0,
+   "explanation": "Redes Wi-Fi abertas podem ser falsas ou monitoradas. Para coisas importantes, como banco, prefira os dados móveis (4G/5G).",
+   "topic": "Wi-Fi público"
+  },
+  {
+   "category": "geral",
+   "stem": "O celular avisa que há uma atualização do sistema disponível. Qual é o principal motivo para instalá-la logo?",
+   "options": [
+    "Corrigir falhas de segurança",
+    "Mudar o papel de parede",
+    "Liberar espaço",
+    "Deixar a bateria igual",
+    "Ganhar novos aplicativos"
+   ],
+   "correct": 0,
+   "explanation": "Atualizações corrigem brechas que criminosos já conhecem. Adiar a atualização deixa a porta aberta por mais tempo.",
+   "topic": "atualizações"
+  },
+  {
+   "category": "geral",
+   "stem": "Uma pessoa recebe uma ligação de alguém dizendo ser do banco. A voz conhece o nome dela e pede para instalar um app de \"proteção\" que permite ver a tela do celular. Isso é:",
+   "options": [
+    "Golpe do falso suporte",
+    "Atendimento normal",
+    "Atualização do banco",
+    "Pesquisa de satisfação",
+    "Promoção do banco"
+   ],
+   "correct": 0,
+   "explanation": "Bancos nunca pedem para instalar apps de acesso remoto. Esse é o golpe do falso funcionário/suporte: com o app, o golpista controla o celular.",
+   "topic": "falso suporte"
+  },
+  {
+   "category": "geral",
+   "stem": "Num estacionamento, um adesivo com QR Code promete \"pagamento rápido\". Ao ler, abre um site pedindo os dados do cartão. O mais seguro é:",
+   "options": [
+    "Pagar no caixa oficial",
+    "Pagar pelo QR Code",
+    "Mandar foto do cartão",
+    "Ignorar a placa oficial",
+    "Pagar pelo link do SMS"
+   ],
+   "correct": 0,
+   "explanation": "QR Codes falsos podem ser colados por cima dos verdadeiros. Prefira pagar no caixa ou no app oficial do estabelecimento.",
+   "topic": "QR Code falso"
+  },
+  {
+   "category": "geral",
+   "stem": "Você recebe um vídeo do seu chefe pedindo uma transferência urgente, mas a voz e o rosto parecem um pouco \"estranhos\". O que pode ser?",
+   "options": [
+    "Deepfake",
+    "Vídeo comprimido",
+    "Problema na câmera",
+    "Filtro de beleza",
+    "Conexão lenta"
+   ],
+   "correct": 0,
+   "explanation": "Deepfake é um vídeo ou áudio falso criado com inteligência artificial imitando uma pessoa. Sempre confirme pedidos de dinheiro por outro canal.",
+   "topic": "deepfake"
+  },
+  {
+   "category": "geral",
+   "stem": "Qual destas práticas ajuda a recuperar seus arquivos se o computador for atacado por um vírus?",
+   "options": [
+    "Fazer backup",
+    "Usar senha curta",
+    "Desligar o Wi-Fi",
+    "Apagar o histórico",
+    "Usar o modo anônimo"
+   ],
+   "correct": 0,
+   "explanation": "Backup é uma cópia dos seus arquivos guardada em outro lugar (nuvem ou HD externo). Se algo der errado, você recupera tudo.",
+   "topic": "backup"
+  },
+  {
+   "category": "armadilhas",
+   "stem": "Um número desconhecido, com a foto de um parente, manda: \"Oi, mudei de número. Pode me fazer um Pix de R$ 200? Te devolvo amanhã\". Isso é uma tática comum de:",
+   "options": [
+    "Roubo de identidade",
+    "Ransomware",
+    "DDoS",
+    "Port scanning",
+    "Spam comercial"
+   ],
+   "correct": 0,
+   "explanation": "É o golpe do falso parente: o criminoso usa a foto e o nome de alguém próximo. Ligue para o número antigo da pessoa antes de fazer qualquer Pix.",
+   "topic": "falso parente"
+  },
+  {
+   "category": "armadilhas",
+   "stem": "Alguém diz que é da loja onde você comprou e pede: \"Me passa o código de 6 números que chegou por SMS para confirmar sua compra\". Esse código serve para:",
+   "options": [
+    "Clonar seu WhatsApp",
+    "Confirmar a entrega",
+    "Dar desconto",
+    "Rastrear o pedido",
+    "Cancelar a compra"
+   ],
+   "correct": 0,
+   "explanation": "O código de 6 dígitos ativa o WhatsApp em outro celular. Quem tem esse código toma sua conta. Nunca passe esse código para ninguém.",
+   "topic": "clonagem de WhatsApp"
+  },
+  {
+   "category": "armadilhas",
+   "stem": "Qual recurso do WhatsApp ajuda a impedir que alguém registre sua conta em outro celular?",
+   "options": [
+    "Verificação em duas etapas",
+    "Modo escuro",
+    "Mensagens fixadas",
+    "Status",
+    "Bloqueio de chamadas"
+   ],
+   "correct": 0,
+   "explanation": "A verificação em duas etapas cria um PIN de 6 números que é pedido quando alguém tenta ativar seu WhatsApp. Ative em Configurações > Conta.",
+   "topic": "verificação em duas etapas"
+  },
+  {
+   "category": "armadilhas",
+   "stem": "Um comprador manda um print de comprovante de Pix, mas o dinheiro não aparece na sua conta. O certo é:",
+   "options": [
+    "Conferir no app do banco",
+    "Entregar o produto",
+    "Confiar no print",
+    "Pedir outro print",
+    "Aceitar print por e-mail"
+   ],
+   "correct": 0,
+   "explanation": "Prints de comprovante podem ser editados. Só considere pago quando o valor aparecer no extrato do seu banco.",
+   "topic": "comprovante falso"
+  },
+  {
+   "category": "armadilhas",
+   "stem": "Você recebe um Pix de R$ 500 de um desconhecido e logo ele liga dizendo que foi engano, pedindo que devolva para outra chave. O mais seguro é:",
+   "options": [
+    "Devolver pelo próprio app",
+    "Mandar para a outra chave",
+    "Ignorar o banco",
+    "Pagar uma taxa",
+    "Fazer um Pix novo"
+   ],
+   "correct": 0,
+   "explanation": "No golpe do \"Pix por engano\", o valor recebido pode ser estornado depois. Use a função de devolução do próprio app do banco, nunca outra chave.",
+   "topic": "Pix por engano"
+  },
+  {
+   "category": "armadilhas",
+   "stem": "Num grupo de família circula: \"Ganhe 3 meses de internet grátis, clique e compartilhe com 10 amigos!\". Isso provavelmente é:",
+   "options": [
+    "Golpe para roubar dados",
+    "Promoção oficial",
+    "Aviso do governo",
+    "Corrente segura",
+    "Pesquisa da operadora"
+   ],
+   "correct": 0,
+   "explanation": "Promessas de prêmio que pedem para clicar e compartilhar costumam levar a sites que roubam dados ou instalam vírus.",
+   "topic": "links em grupos"
+  },
+  {
+   "category": "armadilhas",
+   "stem": "Uma \"empresa\" oferece trabalho por WhatsApp: ganhar R$ 300 por dia curtindo vídeos, mas antes é preciso fazer um Pix para \"liberar a tarefa\". Isso é:",
+   "options": [
+    "Golpe do falso emprego",
+    "Vaga legítima",
+    "Estágio remunerado",
+    "Programa do governo",
+    "Trabalho voluntário"
+   ],
+   "correct": 0,
+   "explanation": "Nenhum emprego de verdade pede dinheiro para você começar a trabalhar. Esse é o golpe da tarefa/falso emprego.",
+   "topic": "falso emprego"
+  },
+  {
+   "category": "armadilhas",
+   "stem": "Para diminuir o prejuízo caso o celular seja roubado, uma boa medida no app do banco é:",
+   "options": [
+    "Reduzir o limite do Pix",
+    "Salvar a senha no bloco",
+    "Desativar a biometria",
+    "Deixar o app aberto",
+    "Anotar a senha no celular"
+   ],
+   "correct": 0,
+   "explanation": "Diminuir o limite do Pix (principalmente à noite) faz com que, mesmo num roubo, o criminoso consiga levar bem menos dinheiro.",
+   "topic": "limite do Pix"
+  },
+  {
+   "category": "chaves",
+   "stem": "Qual destas senhas é a mais forte?",
+   "options": [
+    "Cachorro!Azul7Janela",
+    "123456",
+    "maria1990",
+    "senha",
+    "Joao2024"
+   ],
+   "correct": 0,
+   "explanation": "Senhas longas, com palavras misturadas, números e símbolos são muito mais difíceis de descobrir do que datas e sequências.",
+   "topic": "senha forte"
+  },
+  {
+   "category": "chaves",
+   "stem": "Uma pessoa usa a mesma senha no e-mail, no banco e nas redes sociais. Um desses sites sofre vazamento. Qual é o risco?",
+   "options": [
+    "Todas as contas",
+    "Só o site vazado",
+    "Nenhum risco",
+    "Só o e-mail",
+    "Só as redes sociais"
+   ],
+   "correct": 0,
+   "explanation": "Com a senha vazada, criminosos testam a mesma senha em outros sites. Por isso cada conta deve ter uma senha diferente.",
+   "topic": "reutilização de senhas"
+  },
+  {
+   "category": "chaves",
+   "stem": "O que é verificação em duas etapas (2FA)?",
+   "options": [
+    "Senha + um código extra",
+    "Duas senhas iguais",
+    "Trocar a senha 2 vezes",
+    "Login com 2 e-mails",
+    "Senha com 2 números"
+   ],
+   "correct": 0,
+   "explanation": "Na verificação em duas etapas, além da senha você confirma com um código (app, SMS) ou biometria. Mesmo que roubem sua senha, não entram.",
+   "topic": "2FA"
+  },
+  {
+   "category": "chaves",
+   "stem": "Para não precisar decorar dezenas de senhas diferentes, a ferramenta recomendada é:",
+   "options": [
+    "Gerenciador de senhas",
+    "Caderno na mesa",
+    "Mesma senha em tudo",
+    "Bloco de notas do celular",
+    "Navegador anônimo"
+   ],
+   "correct": 0,
+   "explanation": "Um gerenciador de senhas guarda todas com criptografia; você só lembra uma senha principal forte.",
+   "topic": "gerenciador de senhas"
+  },
+  {
+   "category": "chaves",
+   "stem": "Você recebe um alerta de \"login em novo dispositivo\" que não foi você. O primeiro passo é:",
+   "options": [
+    "Trocar a senha",
+    "Ignorar o aviso",
+    "Responder o e-mail",
+    "Apagar o app",
+    "Trocar de celular"
+   ],
+   "correct": 0,
+   "explanation": "Troque a senha imediatamente, encerre as sessões abertas e ative a verificação em duas etapas.",
+   "topic": "conta invadida"
+  },
+  {
+   "category": "chaves",
+   "stem": "Qual é a forma mais segura de bloquear a tela do celular?",
+   "options": [
+    "Senha ou biometria",
+    "Sem bloqueio",
+    "Desenho em L",
+    "Código 0000",
+    "Deslizar para abrir"
+   ],
+   "correct": 0,
+   "explanation": "Senha longa ou biometria protegem seus dados se o celular for perdido. Desenhos simples e 0000 são fáceis de adivinhar.",
+   "topic": "bloqueio de tela"
+  },
+  {
+   "category": "chaves",
+   "stem": "Um colega pede sua senha do sistema da empresa \"só para adiantar um trabalho\". O certo é:",
+   "options": [
+    "Não compartilhar",
+    "Passar por mensagem",
+    "Passar só a metade",
+    "Anotar num papel",
+    "Passar só por e-mail"
+   ],
+   "correct": 0,
+   "explanation": "Senha é pessoal. Se alguém precisa de acesso, deve pedir o próprio login para o responsável.",
+   "topic": "compartilhar senhas"
+  },
+  {
+   "category": "chaves",
+   "stem": "Uma pergunta de segurança como \"nome do seu primeiro animal\" pode ser perigosa porque:",
+   "options": [
+    "A resposta pode estar nas redes",
+    "É difícil demais",
+    "O site esquece",
+    "Ela muda sozinha",
+    "É fácil de esquecer"
+   ],
+   "correct": 0,
+   "explanation": "Muitas respostas aparecem em fotos e posts. Use respostas falsas que só você saiba, guardadas no gerenciador de senhas.",
+   "topic": "perguntas de segurança"
+  },
+  {
+   "category": "compras",
+   "stem": "O que significa o cadeado ao lado do endereço do site?",
+   "options": [
+    "A conexão é criptografada",
+    "O site é honesto",
+    "A loja tem CNPJ",
+    "O produto é original",
+    "O site é do governo"
+   ],
+   "correct": 0,
+   "explanation": "O cadeado (HTTPS) mostra que a conexão é protegida, mas golpistas também usam cadeado. Ele não garante que a loja é confiável.",
+   "topic": "cadeado e HTTPS"
+  },
+  {
+   "category": "compras",
+   "stem": "Um site vende um celular de R$ 5.000 por R$ 799, só no Pix, com contador \"últimas unidades\". O que isso indica?",
+   "options": [
+    "Possível loja falsa",
+    "Ótima promoção",
+    "Erro de digitação",
+    "Black Friday",
+    "Estoque limitado real"
+   ],
+   "correct": 0,
+   "explanation": "Preço bom demais, pressa e pagamento só por Pix são sinais clássicos de loja falsa. Pesquise o CNPJ e a reputação antes.",
+   "topic": "loja falsa"
+  },
+  {
+   "category": "compras",
+   "stem": "Qual endereço parece ser o site oficial de uma loja famosa chamada \"Magazine Exemplo\"?",
+   "options": [
+    "magazineexemplo.com.br",
+    "magazine-exemplo-ofertas.xyz",
+    "rnagazineexemplo.com",
+    "ww2.magazinexemplo.net",
+    "magazineexemplo-oficial.shop"
+   ],
+   "correct": 0,
+   "explanation": "Sites falsos usam terminações estranhas (.xyz), hífens extras e letras trocadas (rn no lugar de m). Digite o endereço oficial você mesmo.",
+   "topic": "domínio parecido"
+  },
+  {
+   "category": "compras",
+   "stem": "Você recebe SMS: \"Sua encomenda está retida. Pague a taxa de R$ 9,90 neste link\". Você não esperava nada. O certo é:",
+   "options": [
+    "Não clicar e conferir",
+    "Pagar a taxa",
+    "Responder o SMS",
+    "Passar o CPF",
+    "Pagar só a metade"
+   ],
+   "correct": 0,
+   "explanation": "É o golpe da falsa taxa de entrega. Confira o rastreio só no site oficial dos Correios ou da loja.",
+   "topic": "falsa entrega"
+  },
+  {
+   "category": "compras",
+   "stem": "No marketplace, o vendedor pede para fechar o negócio pelo WhatsApp e pagar por fora da plataforma. O risco é:",
+   "options": [
+    "Perder a proteção da compra",
+    "Ganhar desconto",
+    "Entrega mais rápida",
+    "Nenhum",
+    "Mais garantia"
+   ],
+   "correct": 0,
+   "explanation": "Pagando fora da plataforma você perde a garantia de devolução. Golpistas pedem isso de propósito.",
+   "topic": "pagamento fora"
+  },
+  {
+   "category": "compras",
+   "stem": "Qual forma de pagamento online ajuda a proteger os dados do seu cartão?",
+   "options": [
+    "Cartão virtual",
+    "Foto do cartão",
+    "Boleto de desconhecido",
+    "Depósito em conta pessoal",
+    "Pix para desconhecido"
+   ],
+   "correct": 0,
+   "explanation": "O cartão virtual tem número diferente do físico e pode ser apagado depois da compra. Se vazar, o prejuízo é menor.",
+   "topic": "cartão virtual"
+  },
+  {
+   "category": "compras",
+   "stem": "Antes de pagar um boleto recebido por e-mail, o que vale conferir?",
+   "options": [
+    "Nome do beneficiário",
+    "Cor do boleto",
+    "Tamanho da letra",
+    "Se tem logo",
+    "Marca d'água"
+   ],
+   "correct": 0,
+   "explanation": "No boleto falso, o código de barras leva o dinheiro para outra pessoa. Confira no app do banco o nome de quem vai receber.",
+   "topic": "boleto falso"
+  },
+  {
+   "category": "compras",
+   "stem": "Uma extensão de navegador promete \"cupons automáticos\" e pede permissão para \"ler e alterar todos os dados dos sites\". O mais prudente é:",
+   "options": [
+    "Não instalar",
+    "Instalar e testar",
+    "Dar permissão total",
+    "Instalar duas",
+    "Instalar sem ler"
+   ],
+   "correct": 0,
+   "explanation": "Extensões com permissões amplas podem ver senhas e dados de cartão. Instale só extensões conhecidas e necessárias.",
+   "topic": "extensões"
+  },
+  {
+   "category": "vida-online",
+   "stem": "Postar fotos da viagem em tempo real, com localização, pode ser arriscado porque:",
+   "options": [
+    "Mostra que a casa está vazia",
+    "Gasta a bateria",
+    "Diminui curtidas",
+    "Deixa a foto pesada",
+    "Deixa o celular lento"
+   ],
+   "correct": 0,
+   "explanation": "Avisar em tempo real onde você está mostra que sua casa está vazia. Prefira postar depois de voltar.",
+   "topic": "localização"
+  },
+  {
+   "category": "vida-online",
+   "stem": "Um perfil com o nome de um famoso diz que você ganhou um sorteio e pede uma \"taxa de envio\" no Pix. Isso é:",
+   "options": [
+    "Golpe do falso sorteio",
+    "Prêmio verdadeiro",
+    "Parceria da marca",
+    "Erro do app",
+    "Brinde de parceiro"
+   ],
+   "correct": 0,
+   "explanation": "Sorteios verdadeiros não cobram taxa. Perfis falsos copiam fotos de famosos e lojas para aplicar golpes.",
+   "topic": "falso sorteio"
+  },
+  {
+   "category": "vida-online",
+   "stem": "Qual configuração ajuda a controlar quem vê suas postagens?",
+   "options": [
+    "Perfil privado",
+    "Modo avião",
+    "Brilho alto",
+    "Notificações ligadas",
+    "Modo economia"
+   ],
+   "correct": 0,
+   "explanation": "Com o perfil privado, só quem você aprova vê suas fotos e informações.",
+   "topic": "privacidade"
+  },
+  {
+   "category": "vida-online",
+   "stem": "Um teste divertido \"descubra seu nome de artista\" pede o nome da sua mãe, sua cidade natal e seu primeiro animal. O problema é:",
+   "options": [
+    "São respostas de segurança",
+    "Nenhum problema",
+    "O teste é chato",
+    "Gasta internet",
+    "Demora para responder"
+   ],
+   "correct": 0,
+   "explanation": "Essas são perguntas comuns de recuperação de conta. Golpistas usam esses testes para coletar respostas.",
+   "topic": "quizzes que coletam dados"
+  },
+  {
+   "category": "vida-online",
+   "stem": "Uma notícia chocante chega no grupo sem fonte e com \"compartilhe antes que apaguem!\". Antes de repassar, você deve:",
+   "options": [
+    "Checar em sites confiáveis",
+    "Repassar rápido",
+    "Mandar só para a família",
+    "Confiar no grupo",
+    "Repassar com aviso"
+   ],
+   "correct": 0,
+   "explanation": "Fake news usam urgência e emoção. Procure a notícia em veículos conhecidos e em agências de checagem.",
+   "topic": "fake news"
+  },
+  {
+   "category": "vida-online",
+   "stem": "Um app de lanterna pede acesso aos seus contatos, mensagens e localização. Isso indica:",
+   "options": [
+    "Permissões exageradas",
+    "Funcionamento normal",
+    "Atualização do sistema",
+    "Uma lanterna melhor",
+    "Atualização do app"
+   ],
+   "correct": 0,
+   "explanation": "Um app só deve pedir o que precisa. Lanterna não precisa de contatos nem mensagens: negue ou desinstale.",
+   "topic": "permissões"
+  },
+  {
+   "category": "vida-online",
+   "stem": "Alguém que você conheceu online ameaça divulgar fotos íntimas se você não pagar. O que fazer?",
+   "options": [
+    "Não pagar e denunciar",
+    "Pagar logo",
+    "Mandar mais fotos",
+    "Apagar tudo e calar",
+    "Responder com ameaças"
+   ],
+   "correct": 0,
+   "explanation": "Isso é sextorsão, um crime. Não pague, guarde as provas (prints), bloqueie e denuncie à polícia e à plataforma. Peça ajuda a alguém de confiança.",
+   "topic": "sextorsão"
+  },
+  {
+   "category": "vida-online",
+   "stem": "A conta de uma amiga manda: \"Estou vendendo minha geladeira, me faz um Pix que eu entrego\". O texto está estranho. O certo é:",
+   "options": [
+    "Confirmar ligando para ela",
+    "Fazer o Pix",
+    "Mandar seu CPF",
+    "Compartilhar o anúncio",
+    "Pedir desconto"
+   ],
+   "correct": 0,
+   "explanation": "Contas invadidas são usadas para vender coisas falsas aos amigos. Fale com a pessoa por outro meio antes de pagar.",
+   "topic": "conta clonada"
+  }
+ ]
+}

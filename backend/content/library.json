@@ -1,0 +1,24 @@
+{
+  "categories": [
+    { "id": "armadilhas", "name": "Armadilhas digitais", "description": "Golpes por mensagem, e-mail, ligação e engenharia social.", "icon": "fish" },
+    { "id": "vida-online", "name": "Vida online", "description": "Hábitos seguros no celular, no computador e na internet.", "icon": "globe" },
+    { "id": "familia", "name": "Família e seus dados", "description": "Como proteger crianças, idosos e toda a família.", "icon": "users" },
+    { "id": "chaves", "name": "Chaves de segurança", "description": "Senhas, verificação em duas etapas e chaves de acesso.", "icon": "key" },
+    { "id": "compras", "name": "Compras online", "description": "Lojas falsas, boletos, certificados e pagamentos.", "icon": "shopping-cart" },
+    { "id": "informacoes", "name": "Proteção de informações pessoais", "description": "CPF, documentos, vazamentos, privacidade e LGPD.", "icon": "shield" }
+  ],
+  "lessons": [
+    { "file": "01", "id": "armadilhas-digitais", "category": "armadilhas", "difficulty": "iniciante" },
+    { "file": "06", "id": "golpes-whatsapp-pix", "category": "armadilhas", "difficulty": "iniciante" },
+    { "file": "07", "id": "phishing-email-sms", "category": "armadilhas", "difficulty": "intermediario" },
+    { "file": "02", "id": "vida-online", "category": "vida-online", "difficulty": "iniciante" },
+    { "file": "12", "id": "aparelhos-protegidos", "category": "vida-online", "difficulty": "iniciante" },
+    { "file": "03", "id": "familia-e-dados", "category": "familia", "difficulty": "iniciante" },
+    { "file": "04", "id": "chaves-de-seguranca", "category": "chaves", "difficulty": "intermediario" },
+    { "file": "08", "id": "verificacao-duas-etapas", "category": "chaves", "difficulty": "intermediario" },
+    { "file": "09", "id": "lojas-falsas", "category": "compras", "difficulty": "iniciante" },
+    { "file": "05", "id": "certificados-de-sites", "category": "compras", "difficulty": "avancado" },
+    { "file": "10", "id": "privacidade-redes-sociais", "category": "informacoes", "difficulty": "iniciante" },
+    { "file": "11", "id": "dados-pessoais-lgpd", "category": "informacoes", "difficulty": "intermediario" }
+  ]
+}

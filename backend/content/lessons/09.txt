@@ -1,0 +1,29 @@
+titulo: Compras online sem cair em lojas falsas
+
+== normal
+img: ilus_compras.jpg | Preço bom demais costuma ser a isca.
+p: Comprar pela internet é prático, mas todos os anos milhares de pessoas pagam por produtos que nunca chegam. Lojas falsas aparecem principalmente em datas como Black Friday e Natal, divulgadas por anúncios patrocinados nas redes sociais e até nos resultados de busca. Elas copiam o visual de grandes marcas e oferecem preços impossíveis para fisgar quem está com pressa.
+h: Sinais de loja falsa
+lista: Preço muito abaixo do mercado (celular de R$ 5.000 por R$ 799). ;; Pagamento só por Pix ou boleto, com "desconto extra". ;; Contador regressivo e "últimas unidades" para criar pressa. ;; Domínio estranho ou recém-criado, diferente do nome da loja. ;; Sem CNPJ, endereço físico ou canais de atendimento. ;; Comentários todos positivos e parecidos, ou com comentários desativados.
+site: https://www.americanas-queima-total.online/ofertas | golpe | O nome usa uma marca famosa, adiciona "queima total" e termina com ".online". Lojas grandes usam domínios próprios e simples. Procure a loja pelo endereço oficial.
+h: Como verificar antes de pagar
+passos: Pesquise o nome da loja + "golpe" ou "reclame aqui". ;; Confira o CNPJ no site da Receita Federal e se o nome bate. ;; Desconfie de lojas que só aceitam Pix para pessoa física. ;; Prefira cartão de crédito (de preferência virtual), que permite contestar a compra. ;; Em marketplaces, nunca feche negócio por fora da plataforma.
+dica: O cartão virtual do seu banco tem número diferente do cartão físico e pode ser apagado depois da compra. Se a loja for falsa ou vazar dados, o prejuízo é muito menor.
+h: Boletos e entregas falsas
+p: No golpe do boleto falso, o documento parece verdadeiro, mas o código de barras manda o dinheiro para o golpista. Antes de pagar, confira no app do banco o nome do beneficiário. Já o golpe da falsa entrega chega por SMS cobrando uma "taxa" para liberar uma encomenda — rastreios só no site oficial dos Correios ou da transportadora.
+sms: Mercado Fácil Vendas | Olá! Vi que você se interessou pelo meu produto. Vamos fechar pelo WhatsApp? Faço 20% de desconto se pagar por Pix direto pra mim, fora do app. | golpe | Pagando fora da plataforma você perde a proteção de compra e não tem como reaver o dinheiro. Golpistas pedem exatamente isso.
+mito: Se a loja aparece no topo do Google, ela é confiável. | mito | Anúncios patrocinados podem ser comprados por qualquer um, inclusive golpistas. Confira o endereço antes de clicar.
+quiz: Qual forma de pagamento dá mais chances de recuperar o dinheiro numa compra que deu errado? | Cartão de crédito ;; Pix para pessoa física ;; Depósito em conta | 1 | No cartão é possível contestar a compra junto ao banco. O Pix é instantâneo e difícil de reverter.
+check: Eu pesquiso a loja antes de comprar ;; Eu uso cartão virtual em compras online ;; Eu confiro o beneficiário de boletos ;; Eu não pago fora da plataforma
+
+== facil
+img: ilus_compras.jpg | Preço muito barato pode ser uma armadilha.
+p: Na internet existem lojas de mentira. Elas parecem lojas de verdade, colocam preços muito baixos e, depois que você paga, o produto nunca chega.
+h: Desconfie quando
+lista: O preço é barato demais. ;; A loja só aceita Pix. ;; Tem um relógio contando o tempo para você comprar rápido. ;; O nome do site é estranho e comprido.
+site: https://www.americanas-queima-total.online | golpe | Esse não é o site da loja de verdade. Tem palavras para chamar atenção e termina com ".online".
+h: Antes de comprar
+passos: Peça ajuda para pesquisar se a loja é conhecida. ;; Prefira pagar com cartão de crédito. ;; Se for boleto, confira no aplicativo do banco o nome de quem vai receber.
+dica: Mensagem pedindo para pagar "taxa de entrega" de um pacote que você não esperava é golpe.
+mito: Se aparece primeiro na pesquisa, é confiável. | mito | Os golpistas também pagam para aparecer primeiro. Confira o nome do site.
+check: Eu desconfio de preço barato demais ;; Eu confiro o nome de quem recebe o boleto

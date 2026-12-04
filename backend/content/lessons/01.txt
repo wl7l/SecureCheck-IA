@@ -1,0 +1,31 @@
+titulo: Como não cair em armadilhas digitais
+
+== normal
+p: Você já reparou como a nossa vida inteira cabe dentro do celular hoje em dia? Conversamos com amigos, pagamos contas e guardamos nossas melhores lembranças ali. O problema é que, do mesmo jeito que a internet facilitou a nossa rotina, ela também abriu portas para pessoas mal-intencionadas. E a maior arma desses golpistas não é um programa de computador super avançado, mas sim a nossa própria distração ou curiosidade. Eles usam uma tática chamada engenharia social, que nada mais é do que aquela velha "conversa fiada" para tentar nos enganar e nos fazer entregar um segredo sem perceber.
+imgs: ilus_celular.jpg | ilus_hackers.jpg
+p: Geralmente, essas armadilhas começam com uma mensagem que mexe com as nossas emoções: medo ("sua conta será bloqueada"), pressa ("só hoje!"), ganância ("você ganhou um prêmio") ou carinho ("mãe, troquei de número"). Quando a emoção sobe, a atenção cai — e é exatamente nesse momento que o golpe acontece.
+h: Os 4 gatilhos que os golpistas mais usam
+lista: Urgência: prazos curtos para você não ter tempo de pensar. ;; Autoridade: fingem ser banco, polícia, empresa ou governo. ;; Recompensa: prêmios, descontos impossíveis, dinheiro fácil. ;; Confiança: usam o nome e a foto de alguém que você conhece.
+dica: Antes de clicar, pagar ou responder, faça a pergunta mágica: "Eu estava esperando por isso?". Se a resposta for não, desconfie.
+h: Teste rápido: é golpe ou não?
+sms: Banco Seguro | ALERTA: detectamos uma compra de R$ 2.890,00 no seu cartão. Se não reconhece, clique em bit.ly/cancelar-compra-agora e cancele em até 10 minutos. | golpe | Banco de verdade não manda link encurtado nem dá prazo de minutos. O golpista quer que você entre em pânico e digite seus dados num site falso. Na dúvida, abra o app oficial do banco.
+sms: Loja de Calçados | Seu pedido #48213 saiu para entrega e chega amanhã entre 8h e 18h. Acompanhe pelo app da loja. | seguro | É uma mensagem informativa, sem link estranho, sem pedido de dados e sem pressa. Mesmo assim, se você não comprou nada, confira direto no app ou site oficial da loja.
+h: O que fazer na prática
+passos: Respire: golpista conta com a sua pressa. ;; Confirme por outro canal: ligue para a pessoa ou para o número oficial da empresa. ;; Não clique em links recebidos: digite você mesmo o endereço do site. ;; Nunca passe senhas, códigos de SMS ou dados do cartão. ;; Na dúvida, mande a mensagem para o SecureCheck analisar.
+mito: Se a mensagem tem meu nome completo e meu CPF, ela só pode ser verdadeira. | mito | Dados pessoais vazam o tempo todo e são vendidos na internet. Golpistas usam essas informações justamente para parecerem confiáveis.
+alerta: Caiu em um golpe? Avise seu banco imediatamente, troque suas senhas e registre um boletim de ocorrência (pode ser pela delegacia online do seu estado). Agir rápido aumenta as chances de recuperar o dinheiro.
+quiz: Qual é o nome da técnica de manipular pessoas para que elas entreguem informações? | Engenharia social ;; Criptografia ;; Backup | 1 | Engenharia social é a "conversa" do golpista: em vez de invadir o sistema, ele engana a pessoa.
+check: Eu desconfio de mensagens com pressa ou prêmio ;; Eu confirmo pedidos de dinheiro ligando para a pessoa ;; Eu não clico em links que chegam por SMS ;; Eu nunca passo códigos que chegam no celular
+
+== facil
+p: Hoje quase tudo está no celular: conversas, fotos e até o dinheiro do banco. Por isso, tem gente má que tenta enganar a gente pelo celular. Eles não precisam ser gênios: eles só precisam que a gente fique distraído ou curioso.
+imgs: ilus_celular.jpg | ilus_hackers.jpg
+p: O golpista manda uma mensagem que mexe com o nosso coração: dá medo, dá pressa ou promete um presente. Quando a gente fica nervoso, faz coisas sem pensar. É aí que ele ataca.
+h: Fique de olho nestes sinais
+lista: Pressa: "faça agora", "só hoje", "em 10 minutos". ;; Medo: "sua conta vai ser bloqueada". ;; Presente bom demais: "você ganhou um prêmio". ;; Alguém conhecido com número novo pedindo dinheiro.
+dica: Antes de fazer qualquer coisa, pergunte para você mesmo: "Eu estava esperando essa mensagem?". Se não estava, desconfie.
+sms: Banco Seguro | ALERTA: compraram R$ 2.890,00 no seu cartão. Clique aqui para cancelar em 10 minutos: bit.ly/cancelar | golpe | O banco de verdade não manda link assim e não fica dando pressa. Feche a mensagem e abra o aplicativo do seu banco, ou ligue para o número que está atrás do seu cartão.
+passos: Calma, não tenha pressa. ;; Ligue para a pessoa ou para a empresa para confirmar. ;; Não clique em links que chegaram por mensagem. ;; Nunca conte senhas nem números que chegam no seu celular. ;; Se ficar em dúvida, peça ajuda a alguém de confiança ou use o SecureCheck.
+mito: Se a mensagem sabe meu nome, ela é de verdade. | mito | Os golpistas conseguem nomes e documentos das pessoas. Saber seu nome não prova nada.
+alerta: Se você caiu em um golpe, não tenha vergonha: ligue logo para o seu banco e conte o que aconteceu. Quanto mais rápido, melhor.
+check: Eu desconfio quando tem pressa ou prêmio ;; Eu ligo para confirmar antes de mandar dinheiro ;; Eu não clico em links estranhos

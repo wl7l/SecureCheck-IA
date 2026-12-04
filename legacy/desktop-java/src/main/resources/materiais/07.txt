@@ -1,0 +1,29 @@
+titulo: E-mails e SMS falsos (phishing)
+
+== normal
+img: ilus_phishing.jpg | Phishing vem de "fishing" (pescar): o golpista joga a isca e espera alguém morder.
+p: Phishing é o golpe em que o criminoso se passa por uma empresa ou pessoa confiável — banco, loja, Correios, Receita Federal, chefe — para fazer você clicar num link, abrir um anexo ou informar dados. Quando a mensagem chega por SMS, o nome técnico é smishing; por ligação, vishing. A isca muda, o objetivo é o mesmo: roubar senhas, dados de cartão ou instalar um programa malicioso.
+h: Como reconhecer
+lista: Remetente estranho: o nome diz "Banco X", mas o e-mail é algo como suporte@bancox-atendimento.net. ;; Saudação genérica: "Prezado cliente" em vez do seu nome. ;; Ameaça ou urgência: "sua conta será bloqueada em 24h". ;; Links que não batem: passe o mouse por cima (sem clicar) e veja o endereço real. ;; Anexos inesperados: .zip, .exe, .html, ou documentos que pedem para "ativar conteúdo/macros". ;; Erros de português e logotipos esquisitos (mas atenção: os golpes estão cada vez mais bem feitos).
+sms: CORREIOS | Sua encomenda BR8823410 esta retida por falta de pagamento da taxa alfandegaria. Regularize em: correios-taxa-entrega.top | golpe | Os Correios não mandam SMS com link para pagar taxa. O endereço termina com ".top" e não é o oficial (correios.com.br). Confira o rastreio digitando o site oficial.
+sms: Gov.br | Seu código de acesso ao gov.br é 482913. Não compartilhe este código com ninguém. | seguro | Parece uma mensagem legítima de código de acesso: não tem link nem pede nada — apenas avisa para não compartilhar. Mas só é segura se foi VOCÊ quem tentou entrar no gov.br agora.
+h: Anexos perigosos
+p: Um truque comum é a extensão dupla: o arquivo se chama "boleto.pdf.exe", mas o Windows esconde o final e você vê só "boleto.pdf". Outro é o documento do Word ou Excel que pede para "habilitar edição" e "habilitar conteúdo": isso ativa macros, pequenos programas que podem baixar vírus. O SecureCheck detecta esses truques quando você envia o arquivo para análise.
+alerta: Nunca habilite macros em documentos recebidos por e-mail, a não ser que você tenha certeza absoluta de quem enviou e por quê.
+h: O caminho seguro
+passos: Não clique no link da mensagem. ;; Abra o app oficial ou digite você mesmo o endereço do site. ;; Se for de alguém conhecido, confirme por telefone. ;; Denuncie: marque como spam/phishing no e-mail. ;; Se clicou e digitou dados, troque a senha na hora e avise o banco.
+mito: Só pessoas desatentas caem em phishing. | mito | Ataques bem feitos enganam até profissionais de tecnologia. Ter um procedimento (desconfiar, confirmar por outro canal) é mais importante do que "ser esperto".
+quiz: Um e-mail diz ser do seu banco e pede para clicar e "atualizar seus dados". O que fazer? | Ignorar o link e abrir o app oficial ;; Clicar e conferir se o site é bonito ;; Responder perguntando se é verdade | 1 | Bancos não pedem atualização de dados por link. Acesse sempre pelo app ou site oficial digitado por você.
+check: Eu passo o mouse no link antes de clicar ;; Eu não habilito macros de anexos ;; Eu confiro o remetente do e-mail ;; Eu acesso o banco só pelo app oficial
+
+== facil
+img: ilus_phishing.jpg | O golpista joga uma "isca", como numa pescaria.
+p: Às vezes chega um e-mail ou uma mensagem fingindo ser do banco, dos Correios ou do governo. Eles querem que você clique num link e digite seus dados. Isso se chama "phishing", que parece com a palavra "pescar" em inglês: eles jogam a isca e esperam alguém morder.
+h: Sinais de mensagem falsa
+lista: Tem pressa ou ameaça: "sua conta vai ser bloqueada". ;; Pede para clicar em um link. ;; Fala "prezado cliente" e não o seu nome. ;; Tem palavras escritas errado.
+sms: CORREIOS | Sua encomenda esta retida. Pague a taxa em: correios-taxa-entrega.top | golpe | Os Correios não mandam mensagem pedindo para pagar taxa por link. Não clique!
+h: O que fazer
+passos: Não clique no link. ;; Abra você mesmo o aplicativo do banco ou da loja. ;; Se ficar com dúvida, pergunte para alguém de confiança ou use o SecureCheck.
+alerta: Recebeu um arquivo que você não pediu? Não abra. Mande para o SecureCheck analisar antes.
+mito: Só cai em golpe quem é bobo. | mito | Os golpes estão muito bem feitos e enganam qualquer pessoa. Por isso o melhor é sempre conferir.
+check: Eu não clico em links de mensagens estranhas ;; Eu abro o aplicativo oficial quando tenho dúvida

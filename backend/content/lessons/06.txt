@@ -1,0 +1,35 @@
+titulo: Golpes no WhatsApp e no Pix
+
+== normal
+img: ilus_whatsapp.jpg | Pedido de Pix com pressa é o sinal de alerta número 1.
+p: O WhatsApp está em praticamente todos os celulares do Brasil e o Pix transfere dinheiro em segundos, 24 horas por dia. Essa combinação é perfeita para o dia a dia — e também para os golpistas, porque um Pix feito é muito difícil de desfazer. Conhecer os golpes mais comuns é a melhor forma de não cair neles.
+h: Golpe do falso parente ("mudei de número")
+p: O criminoso pega a foto de alguém da sua família nas redes sociais, usa um número novo e manda: "Oi, mudei de número". Depois de um papo rápido, vem o pedido de Pix urgente para pagar uma conta. A regra é simples: confirme ligando para o número antigo da pessoa ou faça uma pergunta que só ela saberia.
+sms: Tia Cida | Oi querida, troquei de número! Salva esse. Tô precisando de um favor: paga um boleto pra mim de R$ 980? Meu app do banco travou, amanhã te devolvo sem falta. | golpe | Número novo + pedido de dinheiro + desculpa para não poder pagar sozinha = golpe do falso parente. Ligue para o número antigo da sua tia antes de qualquer coisa.
+h: Clonagem do WhatsApp
+p: Para ativar o WhatsApp em outro aparelho é preciso o código de 6 dígitos que chega por SMS. Golpistas inventam motivos para pedir esse código: "confirmar seu cadastro na promoção", "atualizar seu pedido", "agendar a vacina". Quem tem o código toma a sua conta e pede dinheiro para todos os seus contatos.
+alerta: O código de 6 números do WhatsApp é como a chave da sua conta. Nunca passe para ninguém, nem para quem diz ser da empresa.
+dica: Ative a "Confirmação em duas etapas" no WhatsApp (Configurações > Conta). Ela cria um PIN que é pedido quando alguém tenta registrar seu número em outro celular.
+h: Golpes com Pix
+lista: Comprovante falso: o "comprador" manda print de um Pix que nunca foi feito. Só confie no extrato. ;; Pix por engano: alguém deposita, diz que errou e pede devolução para OUTRA chave. Devolva só pelo botão de devolução do app. ;; QR Code falso: adesivos colados por cima do QR verdadeiro em lojas e estacionamentos. ;; Falsa central: "detectamos um Pix suspeito, faça um Pix de teste para cancelar". Isso não existe.
+sms: Central Pix | Seu CPF foi usado em um Pix de R$ 4.300. Para bloquear, faça agora um Pix de segurança de R$ 1,00 para a chave abaixo e informe o código recebido. | golpe | Não existe "Pix de segurança" nem "Central Pix" que manda mensagem. É uma tentativa de pegar seus dados e o código de acesso da sua conta.
+h: Reduza o estrago
+p: Nos apps dos bancos é possível diminuir o limite do Pix, principalmente à noite, e cadastrar contatos confiáveis. Se o celular for roubado ou se você cair num golpe, o prejuízo será bem menor. Caiu num golpe de Pix? Avise o banco na hora e peça a abertura do MED (Mecanismo Especial de Devolução).
+mito: Se a foto de perfil é da minha mãe, então é ela mesma. | mito | Qualquer pessoa pode copiar uma foto e colocar no perfil. A foto não prova nada.
+quiz: O que fazer se alguém pedir o código de 6 dígitos que chegou por SMS? | Nunca passar o código ;; Passar se for uma loja conhecida ;; Passar só metade | 1 | Esse código ativa sua conta em outro celular. Quem pede o código quer roubar seu WhatsApp.
+check: Meu WhatsApp tem confirmação em duas etapas ;; Eu reduzi o limite de Pix noturno ;; Eu ligo para confirmar pedidos de dinheiro ;; Eu confiro o extrato antes de entregar uma venda
+
+== facil
+img: ilus_whatsapp.jpg | Pedido de Pix com pressa: desconfie!
+p: Quase todo mundo usa WhatsApp e Pix. O Pix é muito rápido, e depois que o dinheiro sai, é difícil voltar. Por isso os ladrões gostam tanto de aplicar golpes por aí.
+h: "Oi, mudei de número"
+p: O ladrão pega a foto de alguém da sua família e manda mensagem de outro número dizendo que trocou de celular. Depois pede dinheiro com pressa. Antes de mandar qualquer valor, ligue para o número antigo da pessoa.
+sms: Tia Cida | Oi querida, troquei de número! Paga um boleto pra mim de R$ 980? Amanhã te devolvo. | golpe | Número novo pedindo dinheiro é golpe. Ligue para a sua tia no número que você já tinha.
+h: O código que chega por mensagem
+p: Quando chega no celular um código de 6 números do WhatsApp, ele é só seu. Se alguém pedir esse código, é ladrão querendo roubar seu WhatsApp.
+alerta: Nunca passe o código de 6 números para ninguém. Nem para quem diz que é da loja, do banco ou do posto de saúde.
+h: Cuidados com o Pix
+lista: Só entregue algo quando o dinheiro aparecer no seu banco (não confie em foto de comprovante). ;; Se alguém mandou um Pix "por engano", devolva pelo botão do próprio banco. ;; Não existe "Pix de teste" para cancelar compra.
+dica: Peça ajuda para diminuir o limite do Pix no aplicativo do banco. Se acontecer algo, você perde bem menos.
+mito: A foto é da minha mãe, então é ela. | mito | Qualquer um pode copiar uma foto. Ligue para ter certeza.
+check: Eu ligo antes de mandar Pix ;; Eu nunca passo o código do WhatsApp ;; Eu confiro se o dinheiro caiu de verdade
